@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Martina Riccelli — Attrice · Performer · Modella</title>
+  <meta name="description" content="Biglietto da visita digitale di Martina Riccelli — Attrice diplomata all'Accademia di Cinematografia Studio Emme. Torino (appoggi Milano, Bologna, Roma)." />
+  <link rel="canonical" href="https://martinariccelli.github.io/" />
+  <link rel="icon" href="assets/favicon.svg?v=20261126" type="image/svg+xml" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=20261126" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:title" content="Martina Riccelli — Attrice · Performer" />
+  <meta property="og:description" content="Contatti e profili ufficiali. Base Torino · Appoggi Milano, Bologna, Roma." />
+  <meta property="og:url" content="https://martinariccelli.github.io/" />
+  <meta property="og:image" content="https://martinariccelli.github.io/assets/og-card.jpg?v=20261126" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Martina Riccelli — Attrice · Performer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#3d0a1a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bordeaux: #5e132b;
+      --bordeaux-deep: #3d0a1a;
+      --text-light: #faf4ef;
+      --muted-light: #e3cfd5;
+      --champagne: #e0ba7d;
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; }
+    html { overflow-x: clip; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: clip;
+      background:
+        radial-gradient(880px 520px at 86% 6%, rgba(168, 43, 81, 0.34), transparent 62%),
+        radial-gradient(660px 440px at 10% 90%, rgba(224, 186, 125, 0.12), transparent 60%),
+        linear-gradient(155deg, #4b0d21 0%, #65152f 52%, #2f0613 100%);
+      color: var(--text-light);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px 34px;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; }
+
+    :focus-visible {
+      outline: 2px solid var(--champagne);
+      outline-offset: 3px;
+    }
+
+    .card-shell {
+      width: 100%;
+      max-width: 490px;
+      background: rgba(34, 5, 14, 0.42);
+      border: 1px solid rgba(224, 186, 125, 0.36);
+      border-radius: var(--radius);
+      padding: 32px 26px 26px;
+      box-shadow: 0 28px 70px rgba(14, 2, 6, 0.55);
+      text-align: center;
+    }
+
+    .portrait-wrap {
+      width: 100%;
+      max-width: min(172px, 44vw);
+      margin: 0 auto 18px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1.5px solid rgba(224, 186, 125, 0.48);
+      background: var(--bordeaux-deep);
+      aspect-ratio: 4 / 5;
+      box-shadow: 0 20px 46px rgba(16, 2, 7, 0.52);
+    }
+    .portrait-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 18%;
+      display: block;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: var(--champagne);
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(38px, 7.5vw, 52px);
+      line-height: 1.02;
+      font-weight: 600;
+      margin: 0 0 10px;
+      letter-spacing: -0.4px;
+      color: #ffffff;
+    }
+
+    .bio {
+      font-size: 14.5px;
+      color: var(--muted-light);
+      margin: 0 auto 16px;
+      max-width: 410px;
+    }
+    .bio strong { color: #ffffff; font-weight: 600; }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 22px;
+    }
+    .chip {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      color: #f8eff1;
+    }
+    .chip strong { color: var(--champagne); font-weight: 600; }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: 11px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease, filter 0.15s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-full { grid-column: 1 / -1; }
+    .btn-champagne {
+      background: var(--champagne);
+      color: var(--bordeaux-deep);
+      box-shadow: 0 10px 24px rgba(16, 2, 6, 0.34);
+    }
+    .btn-champagne:hover { filter: brightness(1.06); }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.10);
+      border-color: rgba(224, 186, 125, 0.55);
+      color: #ffffff;
+    }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.18); }
+    .btn-ghost {
+      background: transparent;
+      border-color: rgba(255, 255, 255, 0.42);
+      color: var(--text-light);
+    }
+    .btn-ghost:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.65); }
+
+    .contact-strip {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      margin-top: 22px;
+      padding-top: 14px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 16px;
+      font-size: 13px;
+      color: var(--muted-light);
+    }
+    .social-links a {
+      padding: 4px 2px;
+      transition: color 0.15s ease;
+    }
+    .social-links a:hover { color: var(--champagne); }
+
+    .footer-line {
+      margin-top: 14px;
+      font-size: 12px;
+      color: rgba(227, 207, 213, 0.82);
+    }
+
+    @media (max-width: 520px) {
+      body { padding: 14px 12px 24px; }
+      .card-shell { padding: 22px 16px 20px; border-radius: 16px; }
+      .portrait-wrap { max-width: min(148px, 40vw); margin-bottom: 14px; }
+      h1 { font-size: 36px; }
+      .bio { font-size: 13.8px; margin-bottom: 14px; }
+      .chip { font-size: 11.5px; padding: 4px 9px; }
+      .actions { gap: 8px; }
+      .btn { font-size: 12.8px; padding: 9px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card-shell">
+    <div class="portrait-wrap">
+      <img
+        src="assets/headshot.jpg?v=20261126"
+        alt="Martina Riccelli — Ritratto"
+        width="600"
+        height="750"
+        fetchpriority="high"
+        onerror="this.onerror=null; this.src='assets/placeholder-headshot.svg';"
+      />
+    </div>
+
+    <div class="kicker">Attrice · Performer · Modella</div>
+    <h1>Martina Riccelli</h1>
+    <p class="bio">
+      Diplomata all'<strong>Accademia di Cinematografia <span style="white-space:nowrap;">"Studio Emme"</span></strong>.<br />
+      Base a <strong>Torino</strong> · Appoggi su <strong>Milano, Bologna e Roma</strong>.
+    </p>
+
+    <div class="chips">
+      <span class="chip"><strong>Età scenica:</strong> 18–24</span>
+      <span class="chip"><strong>Altezza:</strong> 172 cm</span>
+      <span class="chip"><strong>Occhi:</strong> Verdi</span>
+      <span class="chip"><strong>Lingue:</strong> IT · EN · ES</span>
+      <span class="chip"><strong>Danza:</strong> 18 anni</span>
+    </div>
+
+    <div class="actions">
+      <a href="assets/Martina_Riccelli.vcf?v=20261126" class="btn btn-champagne btn-full">＋ Salva Contatto</a>
+      <a href="mailto:riccellimartina15@gmail.com" class="btn btn-secondary">✉ Scrivimi</a>
+      <button type="button" class="btn btn-secondary" id="copy-email-btn">Copia Email</button>
+      <span id="copy-status" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;"></span>
+    </div>
+
+    <footer class="contact-strip">
+      <div class="social-links">
+        <a href="https://www.rbcasting.com/rb/web/martinariccelli" target="_blank" rel="noopener">RB Casting ↗</a>
+        <a href="https://instagram.com/martina.riccelli" target="_blank" rel="noopener">IG @martina.riccelli</a>
+        <a href="https://www.tiktok.com/@tiiinar" target="_blank" rel="noopener">TikTok @tiiinar</a>
+      </div>
+
+      <div class="footer-line">
+        <a href="https://martinariccelli.github.io/" style="color: var(--champagne);">martinariccelli.github.io</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const copyBtn = document.getElementById('copy-email-btn');
+    const copyStatus = document.getElementById('copy-status');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        const email = 'riccellimartina15@gmail.com';
+        let copied = false;
+        try {
+          await navigator.clipboard.writeText(email);
+          copied = true;
+        } catch {
+          try {
+            const ta = document.createElement('textarea');
+            ta.value = email;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.focus();
+            ta.select();
+            copied = document.execCommand('copy');
+            document.body.removeChild(ta);
+          } catch {}
+        }
+        if (copied) {
+          copyBtn.textContent = '✓ Copiata';
+          if (copyStatus) copyStatus.textContent = 'Email copiata negli appunti';
+          setTimeout(() => {
+            copyBtn.textContent = 'Copia Email';
+            if (copyStatus) copyStatus.textContent = '';
+          }, 2200);
+        } else {
+          window.location.href = 'mailto:' + email;
+        }
+      });
+    }
+  </script>
+</body>
+</html>
